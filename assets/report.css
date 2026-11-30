@@ -8,3 +8,5 @@ header,.hero,footer{background:var(--night);color:#ecf2f7}header .wrap,footer .w
 @media print{header,footer,.actions,.tools,.skip{display:none}.hero,.band{background:white;color:black}.hero .wrap,.finding{display:block;min-height:0}.hero .intro,.hero .kicker{color:black}.plate{display:none}.section{padding:1rem 0}.wrap{width:100%}}
 
 header :focus-visible,.hero :focus-visible,footer :focus-visible{outline-color:#ffbb66}
+
+.rule-map,.rule-directory{border-left:3px solid #85aeca;padding:.75rem 1.15rem;margin:1rem 0 1.5rem;background:#edf3f6}.rule-group+.rule-group{margin-top:.8rem}.rule-group ul,.rule-directory ul{margin:.25rem 0;padding-left:1.3rem}.rule-group a,.rule-directory a,.review-index a{overflow-wrap:anywhere}.rule-group code,.review-index code,.rule-directory code{font-family:var(--mono);font-size:.9em}.review-index{display:block;margin-bottom:1.25rem}.review-index ol{padding-left:1.75rem}.review-index li{padding:.35rem 0}.review-index a{text-decoration:underline}.rule-directory summary{cursor:pointer;font-weight:650}.rule-directory li{padding:.3rem 0}
